@@ -1,5 +1,5 @@
-let canvas = document.querySelector("#main_canvas");
-let ctx = canvas.getContext("2d");
+const canvas = document.querySelector("#main_canvas");
+const ctx = canvas.getContext("2d");
 
 function clear_canvas() {
     ctx.clearRect(0,0,200,200);
