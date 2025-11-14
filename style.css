@@ -1,0 +1,16 @@
+body {
+    background-color: orange;
+    margin: 0;
+}
+
+canvas {
+    margin-top: 5px;
+    margin-left: 5px;
+    display: block;
+    background-color: white;
+}
+
+button {
+    margin-top: 5px;
+    margin-left: 5px;
+}
